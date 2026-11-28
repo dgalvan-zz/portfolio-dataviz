@@ -39,7 +39,7 @@ My goal is to use attendance data to identify schools and student groups experie
    
    -Interview 2 : The participant understood that the story focused on chronic absenteeism in Pittsburgh Public Schools but suggested making the intended audience and call to action clearer. Specifically, the participant wanted to understand who should use these findings and what actions they could take based on the data.
    
-   -Interview 3
+   -Interview 3 : Chronic absenteeism is a prominent issue in Pittsburgh public schools that can be reduced through student support initiatives. 
 
 
 2. Is there anything confusing about the visualizations?
@@ -48,7 +48,7 @@ My goal is to use attendance data to identify schools and student groups experie
    
    -Interview 2 : The participant pointed out that the racial and ethnic group visualization could be misleading because some groups had high chronic absenteeism rates but small student populations, while larger groups had lower percentages but more students affected. The participant suggested including both percentages and student counts to make these differences easier to understand.
    
-   -Interview 3:
+   -Interview 3: For the visualizations for high schools, middle schools, and primary schools, using the same colors in all three graphs makes me think that the schools are the same, but in reality they are all different schools. However, the colors are consistent with the rest of the story. 
    
 3. Can you identify which schools have higher chronic absenteeism rates?
    
@@ -56,7 +56,7 @@ My goal is to use attendance data to identify schools and student groups experie
    
    -Interview 2 : Not addressed. 
    
-   -Interview 3 :
+   -Interview 3 : It seems like high schools have the highest chronic absenteeism rates, although there are spikes for both middle and primary schools during the pandemic. 
    
    
 4. Can you explain in your own words what the percentages in this graph represent?
@@ -65,7 +65,7 @@ My goal is to use attendance data to identify schools and student groups experie
    
    -Interview 2 : Not addressed. 
    
-   -Interview 3 :
+   -Interview 3 : the percentages represent the proportion of students in that demographic that are chronically absent.  
    
 5. What would you change to make this story clearer?
 
@@ -73,7 +73,7 @@ My goal is to use attendance data to identify schools and student groups experie
    
    -Interview 2 : The participant recommended providing more context for the racial and ethnic group comparisons by including student population sizes alongside absenteeism rates, or even separate the graph by population size, maybe? 
    
-   -Interview 3 :
+   -Interview 3 : I think separating the call to action into its own section would help tie all the data together into a final conclusion. 
    
 
 6. After exploring this story, do you feel you have enough information to understand where additional student support programs might be needed? What information is missing?
@@ -82,7 +82,7 @@ My goal is to use attendance data to identify schools and student groups experie
    
    -Interview 2 :  Not addressed. 
    
-   -Interview 3 :
+   -Interview 3 : f there are any resources used by the public schools in other districts that could help (e.g. the community resources you mentioned), linking those would help support the call to action. 
    
 
 
