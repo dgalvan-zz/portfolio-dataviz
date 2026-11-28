@@ -82,7 +82,7 @@ My goal is to use attendance data to identify schools and student groups experie
    
    -Interview 2 :  Not addressed. 
    
-   -Interview 3 : f there are any resources used by the public schools in other districts that could help (e.g. the community resources you mentioned), linking those would help support the call to action. 
+   -Interview 3 : If there are any resources used by the public schools in other districts that could help (e.g. the community resources you mentioned), linking those would help support the call to action. 
    
 
 
