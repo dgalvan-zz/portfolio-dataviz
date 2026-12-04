@@ -17,7 +17,8 @@ Another suggestion was to separate the call to action from the rest of the story
 I also found a way to represent both the percentage of chronically absent students and the student population size of each demographic group. I replaced the heatmap with a treemap, which allowed me to use the size of each rectangle to represent the student population and color to represent the chronic absenteeism rate. 
 
 ## The audience
-Since I started the project, I knew that the main audience was school directors, teachers, and policymakers. And through the development of my project until the end, they are still the target audience my project is intended for. 
+Since I started the project, I knew that the main audience was school directors, teachers, and policymakers. During the interviews conducted, the interviewees expressed clarity about the target audience. Mainly, what I wanted to share was what schools/students need more support in order to reduce the absenteeism rate, and the main audience who can directly be involved and actually take action in this issue are directors, teachers, and policymakers together. 
+
 
 ## Final design decisions
 Initially, I used a line chart to represent chronic absenteeism by race and ethnicity. However, some lines showed very high percentages even though the student populations they represented were very small. I realized that, at a glance, this could confuse the audience. 
