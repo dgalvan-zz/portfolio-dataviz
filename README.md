@@ -21,12 +21,14 @@ Hi everyone! I'm a master's student in Public Policy and Management (Data Analyt
 
 # Coursework & Projects
 
-## Assignment 1: 
+## Assignment 1: Data Visualization Examples
+An exploration of effective and ineffective data visualizations, focusing on how design choices influence the interpretation of data.
 
-## Assignment 2:
+## Assignment 2: Critique by Design
+Evaluating and redesigning existing visualizations to improve clarity, accessibility, and storytelling.
 
-## Final project
-
+## Final project: Chronic Absenteeism in Pittsburgh Public Schools
+A data-driven story exploring attendance trends, demographic disparities, and differences across schools to better understand chronic absenteeism.
 
 
 ## References
