@@ -7,7 +7,7 @@ title: Final project III
 # The final data story
 > final data story on Shorthand.
 
-[Text here!](https://preview.shorthand.com/c1hP1gsPiOSlKgyi/responsive/desktop)
+[Shorthand link](https://carnegiemellon.shorthandstories.com/f2318ffe-a8ce-4eb4-9a40-f7cebf6916ae/index.html)
 
 # Changes made since Part II
 Based on the interviews I did, I followed some of the recommendations provided by the participants. One suggestion was to clearly explain what is considered chronic absenteeism. To address this, I included an image showing that missing 18 days of school represents 10% of a typical 180-day school year, which is considered chronic absenteeism.
