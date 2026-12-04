@@ -28,16 +28,25 @@ Hi everyone! I'm a master's student in Public Policy and Management (Data Analyt
 
 ## Assignment 1: Data Visualization Examples
 An exploration of effective and ineffective data visualizations, focusing on how design choices influence the interpretation of data.
+<a href="dataviz-examples.html" style="font-size: 13px;">
+  Explore assignment →
+</a>
 
 ## Assignment 2: Critique by Design
 Evaluating and redesigning existing visualizations to improve clarity, accessibility, and storytelling.
+<a href="critique-by-design.html" style="font-size: 13px;">
+  Explore assignment →
+</a>
 
 ## Final project: Chronic Absenteeism in Pittsburgh Public Schools
 A data-driven story exploring attendance trends, demographic disparities, and differences across schools to better understand chronic absenteeism.
+<div style="font-size: 13px;">
+  <a href="final-project-part-one.html">Part I</a> |
+  <a href="final-project-part-two.html">Part II</a> |
+  <a href="final-project-part-three.html">Part III</a>
+</div>
 
 
-## References
-_List any references you used here._
 
 ## AI acknowledgements
 _I used grammarly for grammar, also OpenAI Codex was used to help improve this portfolio’s design, navigation, and layout, and to create an interactive visual resume from my existing resume.
