@@ -105,10 +105,6 @@ These changes would make the story more focused, easier to interpret, and more u
 
 
 
-
-## References
-_List any references you used here._
-
 ## AI acknowledgements
 _I used AI to select my preferred colors, to organize the my markdown table with the interviews and also to check grammar and sentences organization._
 
