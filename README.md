@@ -14,10 +14,15 @@ Welcome to my Telling Stories with Data portfolio at Carnegie Mellon University.
 # About me
 Hi everyone! I'm a master's student in Public Policy and Management (Data Analytics Track) with a concentration in AI at Carnegie Mellon University. My background includes teaching, data engineering, and financial data analytics. I'm interested in data science, analytics, and AI, and I'm excited to learn how to create effective visualizations and communicate insights through data.
 
-# What I hope to learn
+# What I learned
 
-1. By the end of this course, I hope to be able to look at a visualization and say, "That's great work," or "That needs improvement," and explain why.
-2. I also hope to be able to create effective visualizations that clearly communicate the message I want to convey to my audience.
+1. How to critically evaluate data visualizations and identify opportunities for improvement.
+
+2. How to create effective visualizations that communicate a clear message to an intended audience.
+
+3. How to combine data analysis, design, and storytelling to communicate meaningful insights.
+
+4. How to use data visualization to explore real-world public policy challenges.
 
 # Coursework & Projects
 
